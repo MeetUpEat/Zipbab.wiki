@@ -1,4 +1,4 @@
-<img src="https://github.com/MeetUpEat/Zipbab/assets/52482206/5eae492f-0560-44bb-b3c3-db7bb403947e" width=200>
+<img src="https://github.com/MeetUpEat/Zipbab/assets/52482206/5eae492f-0560-44bb-b3c3-db7bb403947e" width=200> <br>
 
 위와 같이 Marker를 생성하여 Map에 지정해준 모습이다.
 
@@ -16,10 +16,11 @@ Marker에 Tag로 MeetingDocumentID 값은 지정해줬지만, setOnLabelClickLis
 
 여러 불편함과 미래에 대한 불확실성이 충분히 있기에 NaverMap으로 변경을 결정했다.
 
-NaverMap은 동일하게 Demo Project를 지원하는데 조금의 오류만 수정하니 Local에서도 잘 돌아갔고, 
+- NaverMap은 동일하게 Demo Project를 지원하는데 조금의 오류만 수정하니 Local에서도 잘 돌아갔고, 
 프로젝트 코드의 가독성이 매우 좋아 공식문서를 보지 않아도 개발이 가능할 정도였다. 
 (기본 세팅, 마커, 클러스터링 등) 물론 봐야 겠지만,,, ㅎㅎㅎ
 
-공식문서 학습과 데모 앱 리팩토링을 한 뒤, KakaoMap을 NaverMap으로 변경하는데는 단 2일 밖에 소요되지 않았다. 진작 NaverMap으로 시작할 껄...
+- 공식문서 학습과 데모 앱 리팩토링을 한 뒤, KakaoMap을 NaverMap으로 변경하는데는 단 2일 밖에 소요되지 않았다. 진작 NaverMap으로 시작할 껄...
 
-얻게된 인사이트 : 공식문서나 여러 후기, 트래픽 조건 등만 보고 결정할 게 아니라 시간이 조금 걸리더라도 둘 다 직접 해보고 선택했으면 오히려 더 시간을 아낄 수 있었다는 점을 배울 수 있었다.
+인사이트 
+- 공식문서나 여러 후기, 트래픽 조건 등만 보고 결정할 게 아니라 시간이 조금 걸리더라도 둘 다 직접 해보고 선택했으면 오히려 더 시간을 아낄 수 있었다는 점을 배울 수 있었다.
