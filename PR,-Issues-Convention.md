@@ -27,9 +27,14 @@
 
   - 이슈 Title 컨벤션 : 내용 (태그 대신 Label 달기)
 ```
-  - .github/ISSUE_TEMPLATE.md
-   -*이슈 작성시 밑의 양식에 맞춰서 내용작성
-   -🚅 Issue 한 줄 요약
-   -🤷 Issue 세부 내용
-   -✨ 기대 결과
+- .github/ISSUE_TEMPLATE.md에 적용된 아래 양식에 적합하도록 작성
+
+ -*이슈 작성시 밑의 양식에 맞춰서 내용작성
+
+ -🚅 Issue 한 줄 요약
+
+ -🤷 Issue 세부 내용
+
+ -✨ 기대 결과
+
 ```
