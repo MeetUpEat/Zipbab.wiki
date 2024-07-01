@@ -24,11 +24,13 @@
 
 `6/3 12시 김태영`<br>
 - 30라인의 toObject 메서드를 사용하려면 class의 인자가 없는 기본 생성자를 필요로 하여 user, meeting 등 firestore에서 가져올 때 쓰는 모든 data class에 기본 생성자를 추가하도록 협의하였습니다
-- <img src="img_3.png" width=800> <br><br>
+- <img src="https://github.com/MeetUpEat/Zipbab/assets/52482206/e98863dc-e5dc-411e-88d6-dfda8d563895" width=800> <br><br>
+
 
 `6/3 15시 김태영`<br>
 fitler - Cost의 name값이 String이 아닌 Int 타입이여서 수정했습니다. "3만원 이하", "3~5만원" 등의 텍스트가 들어갈 예정입니다.
-<img src="img_4.png" width=400> <br><br>
+<img src="https://github.com/MeetUpEat/Zipbab/assets/52482206/75619e08-9328-47bd-b235-fde3bf61c58c" width=400> <br><br>
+
 
 `6/3 17시 김태영, 최윤찬, 이종성`<br>
 - 모임 검색 시 모임 리스트 item 내부에 호스트의 온도가 있는데, Meeting data class 에서 누락되어 추가합니다 (최윤찬, 김태영)
@@ -45,7 +47,7 @@ AppSettingRepository의 getPrivacyInfo() : String로 개인정보처리방침 No
 - 따라서, name과 type을 모두 string으로 하는 부 생성자가 필요하여 추가하였습니다. <br>
   - 정상 - [Cost(name=3만원 이하, type=1), Cost(name=3~5만원, type=2), Cost(name=5~10만원, type=3), Cost(name=10만원 이상, type=4)] <br>
   - 가끔 - [Cost(type=1, name=3만원 이하), Cost(name=3~5만원, type=2), Cost(name=5~10만원, type=3), Cost(name=10만원 이상, type=4)] <br>
-<img src="img_5.png" width=400> <br><br>
+<img src="[img_5.png](https://github.com/MeetUpEat/Zipbab/assets/52482206/15c47c29-61e7-4654-bba4-c6170f1d52b0)" width=400> <br><br>
 
 `6/5 18시 김태영`<br>
 - [팀 규칙 추가]
@@ -63,6 +65,7 @@ AppSettingRepository의 getPrivacyInfo() : String로 개인정보처리방침 No
 
 `6/7 17시 이종성`<br>
 - 각 Fragment에서 데이터를 사용하는 것은 XxxUiState -> 각 화면에서만 사용하는 data class / 전달 과정에서 사용하는 data class 네이밍은 XxxUi -> 공용 <br><br>
+<img src="https://github.com/MeetUpEat/Zipbab/assets/52482206/bf668cfa-2b65-41e4-b05c-faddbad22440" width=400>
 
 `6/11 16시 김태영, 이종성`<br>
 - notification 권한 알림은 MainActivity의 splash 화면 띄울 때 같이 요청한다.
@@ -72,7 +75,8 @@ AppSettingRepository의 getPrivacyInfo() : String로 개인정보처리방침 No
 
 `6/13 10시 김태영`<br>
 - Label Icon에서 bitmap은 로딩 속도(라벨 생성 속도), 이미지 크기 등의 이슈가 있어 일반 Marker Icon(drawable)로 변경되었습니다. <br>
-<img src="img_6.png" width=300> <br><br>
+<img src="[img_6.png](https://github.com/MeetUpEat/Zipbab/assets/52482206/5eae492f-0560-44bb-b3c3-db7bb403947e)" width=300> <br><br>
 
 `6/26 11시 김태영`<br>
 - 저희가 모두 공통 텍스트 스타일을 사용했기 때문에 text_styles.xml 파일에서 textColor를 지정하여 다크모드에 대한 텍스트 색상은 한 번에 대응하려고 합니다. <br><br>
+<img src="https://github.com/MeetUpEat/Zipbab/assets/52482206/b1298f8b-a5e4-4bfd-b463-e3342ec93481" width=400>
