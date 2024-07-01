@@ -6,9 +6,13 @@
 |----------------------------------------------------|----------------------------------------------|--------------------------------------------------------|------------------------------------------------------|
 | **[@rlaxodud214](https://github.com/rlaxodud214)** | **[@kory0115](https://github.com/kory0115)** | **[@DoTheBestMayB](https://github.com/DoTheBestMayB)** | **[@yoonchanchoi](https://github.com/yoonchanchoi)** |
 
+<br><br>
+
 ## 발표 자료 🎞 - 추후 업로드
 - [시연 영상]()
 - [발표 영상]()
+
+<br><br>
 
 ## Trouble Shooting
 
@@ -18,11 +22,13 @@
 |  문제  | 모임의 개수가 많아짐에 따라 xxx개에 달하며, 모두 표시 시 성능 문제 발생 |
 | 해결책 | Clustering 적용 (NaverMap - Cluster 및 Leaf Marker 적용)          |
 | 결과   | 최적화 결과 로딩 속도 변화는 Nm/s -> Nm/s로, xx% 개선 |
+<br><br>
 
 ## 유지보수 및 개선사항
 
 #### 2024년 06월 18일 : [[v1.0.3] 지도 관련 사용자 피드백 반영](https://github.com/MeetUpEat/Zipbab/releases/tag/untagged-49b0ba9cced2a2089747)
 
+<br><br>
 
 ## Ground Rule
 
