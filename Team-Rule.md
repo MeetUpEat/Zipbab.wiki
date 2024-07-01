@@ -1,5 +1,5 @@
 <aside>
-<img src="/icons/arrow-right_green.svg" alt="/icons/arrow-right_green.svg" width="40px" /> 코딩 컨벤션
+코딩 컨벤션
 충돌이 있을 경우, Kotlin Convention 가이드 준수
 
 [[Coding conventions | Kotlin](https://kotlinlang.org/docs/coding-conventions.html)](https://kotlinlang.org/docs/coding-conventions.html)
@@ -92,4 +92,27 @@
             <string name="tv_or">Or</string>
             
     - 리소스 파일명 : img_like.png / ic_like.png etc..
+</aside>
+
+<aside>
+###커밋 컨벤션
+
+- `add` : 새로운 파일 및 폴더 추가
+- `feat` : 새로운 기능 추가
+- `fix` : 버그 수정
+- `docs` : 문서 수정
+- `refactor` : 코드 리펙토링
+- `comment` : 필요한 주석 추가 및 변경
+- `remove` : 파일을 삭제하는 작업만 수행한 경우
+</aside>
+
+<aside>
+###깃허브 룰
+
+- 3명 전원이 approve 해야지만 merge 가능
+    - 코드 리뷰는 PR이 올라온 후 24시간 이내에 request Change 또는 이유 있는 승인 코멘트를 남기기
+- 코드 리뷰 코멘트 남길 때, 필수/선택으로 나눠서 작성하기
+    - 브랜치 네이밍 컨벤션 : `feat/#3-xxx-xxx-xxx`
+    - PR Title 컨벤션 : 내용 (태그 대신 Label 달기)
+    - 이슈 Title 컨벤션 : 내용 (태그 대신 Label 달기)
 </aside>
