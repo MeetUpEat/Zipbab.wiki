@@ -25,7 +25,7 @@
 #### Multi Module
 - 
 
-#### Di, Hilt
+#### Hilt
 - 
 
 #### Jetpack Navigation
