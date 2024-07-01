@@ -7,6 +7,7 @@
     - 브랜치 네이밍 컨벤션 : `feat/#3-xxx-xxx-xxx`
     - PR Title 컨벤션 : 내용 (태그 대신 Label 달기)
     - 이슈 Title 컨벤션 : 내용 (태그 대신 Label 달기)
+    >이슈 작성시 밑의 양식에 맞춰서 내용작성<br>
     >🚅 Issue 한 줄 요약<br>
     >🤷 Issue 세부 내용<br>
     >✨ 기대 결과<br>
