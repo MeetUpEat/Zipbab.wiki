@@ -1,5 +1,4 @@
-<aside>
-깃허브 룰
+## 깃허브 룰
 
 - 3명 전원이 approve 해야지만 merge 가능
     - 코드 리뷰는 PR이 올라온 후 24시간 이내에 request Change 또는 이유 있는 승인 코멘트를 남기기
@@ -8,7 +7,8 @@
 
     - PR Title 컨벤션 : 내용 (태그 대신 Label 달기)
 
-.github/PULL_REQUEST_TEMPLATE.md에 적용된 아래 양식에 적합하도록 작성
+- .github/PULL_REQUEST_TEMPLATE.md에 적용된 아래 양식에 적합하도록 작성
+
 ``` 
   - pr작성시 밑의 양식에 맞춰서 내용작성
   
