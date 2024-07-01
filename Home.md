@@ -33,8 +33,7 @@
 
 ## 기술적 의사결정
 
-#### KakaoMap으로 개발 중에 NaverMap으로 바꾸게 된 계기는?
-- 링크 첨부(하위 페이지)
+#### [KakaoMap 기반 지도 서비스 개발 중 NaverMap으로 바꾸게 된 계기는?]()
 
 #### `Moshi` vs Gson
 - 
