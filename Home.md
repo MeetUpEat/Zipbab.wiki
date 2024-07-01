@@ -21,7 +21,7 @@
 
 ## 유지보수 및 개선사항
 
-#### 2024년 06월 18일 : [지도 관련 사용자 피드백 반영](https://github.com/MeetUpEat/Zipbab/releases/tag/untagged-49b0ba9cced2a2089747)
+#### 2024년 06월 18일 : [v1.0.3 지도 관련 사용자 피드백 반영](https://github.com/MeetUpEat/Zipbab/releases/tag/untagged-49b0ba9cced2a2089747)
 
 
 ## Ground Rule
