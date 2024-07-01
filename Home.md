@@ -14,6 +14,33 @@
 
 <br>
 
+## 기술 스택
+
+#### Android App Architecture
+- 
+
+#### Single Activity Architecture
+- 
+
+#### Multi Module
+- 
+
+#### Di, Hilt
+- 
+
+#### Jetpack Navigation
+- 
+
+## 기술적 의사결정
+
+#### `Moshi` vs Gson
+- 
+
+#### `Coil` vs Glide
+- 
+
+<br><br>
+
 ## Trouble Shooting
 
 #### 지도화면 내 마커 표시 최적화
