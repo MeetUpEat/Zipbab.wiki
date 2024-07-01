@@ -1,5 +1,5 @@
 <aside>
-### 코딩 컨벤션
+**코딩 컨벤션**
 충돌이 있을 경우, Kotlin Convention 가이드 준수
 
 [[Coding conventions | Kotlin](https://kotlinlang.org/docs/coding-conventions.html)](https://kotlinlang.org/docs/coding-conventions.html)
@@ -95,7 +95,7 @@
 </aside>
 
 <aside>
-# 커밋 컨벤션
+**커밋 컨벤션**
 
 - `add` : 새로운 파일 및 폴더 추가
 - `feat` : 새로운 기능 추가
@@ -107,7 +107,7 @@
 </aside>
 
 <aside>
-### 깃허브 룰
+**깃허브 룰**
 
 - 3명 전원이 approve 해야지만 merge 가능
     - 코드 리뷰는 PR이 올라온 후 24시간 이내에 request Change 또는 이유 있는 승인 코멘트를 남기기
