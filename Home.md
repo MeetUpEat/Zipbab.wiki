@@ -19,7 +19,8 @@
 | 해결책 | Clustering Marker 및 Leaf Marker 적용          |
 | 결과   | 최적화 결과 로딩 속도 변화는 Nm/s -> Nm/s로, xx% 개선 |
 
-## 유지보수 및 개선사항 -> Wiki
+## 유지보수 및 개선사항
+
 #### 2024년 06월 18일 : [지도 관련 사용자 피드백 반영](https://github.com/MeetUpEat/Zipbab/releases/tag/untagged-49b0ba9cced2a2089747)
 
 
