@@ -7,7 +7,8 @@
 
 ### PR Convention
 
-    - PR Title 컨벤션 : 내용 (태그 대신 Label 달기)
+- PR Title 컨벤션 : 내용 (태그 대신 Label 달기)
+
 ```
 - .github/PULL_REQUEST_TEMPLATE.md에 적용된 아래 양식에 적합하도록 작성
 
