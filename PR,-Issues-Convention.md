@@ -6,21 +6,20 @@
 
 
 ### PR Convention
-    - 브랜치 네이밍 컨벤션 : `feat/#3-xxx-xxx-xxx`
 
     - PR Title 컨벤션 : 내용 (태그 대신 Label 달기)
 ```
-    - .github/PULL_REQUEST_TEMPLATE.md에 적용된 아래 양식에 적합하도록 작성
+- .github/PULL_REQUEST_TEMPLATE.md에 적용된 아래 양식에 적합하도록 작성
 
-     - pr작성시 밑의 양식에 맞춰서 내용작성
+ - pr작성시 밑의 양식에 맞춰서 내용작성
   
-     - (필수) 기능 구현 목록
+ - (필수) 기능 구현 목록
   
-     - (필수) 스크린샷 
+ - (필수) 스크린샷 
   
-     - (선택) 집중적으로 코드리뷰 받고 싶은 부분
-  
-     - 참고사항
+ - (선택) 집중적으로 코드리뷰 받고 싶은 부분
+
+ - 참고사항
 ```
 
 ### Issues Convention
