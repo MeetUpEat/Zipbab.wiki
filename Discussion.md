@@ -45,8 +45,8 @@ AppSettingRepository의 getPrivacyInfo() : String로 개인정보처리방침 No
 `6/3 20시 김태영`<br>
 - cost 데이터를 firestore로 부터 전달 받을 때, 아래와 같이 잘 정렬되어 올 때도 있지만, type과 name의 순서가 뒤바껴 올 때가 있어 에러가 발생합니다.
 - 따라서, name과 type을 모두 string으로 하는 부 생성자가 필요하여 추가하였습니다. <br>
-  - 정상 - [Cost(name=3만원 이하, type=1), Cost(name=3~5만원, type=2), Cost(name=5~10만원, type=3), Cost(name=10만원 이상, type=4)] <br>
-  - 가끔 - [Cost(type=1, name=3만원 이하), Cost(name=3~5만원, type=2), Cost(name=5~10만원, type=3), Cost(name=10만원 이상, type=4)] <br>
+  - 정상 - [Cost(name=3만원 이하, type=1), Cost(name=3-5만원, type=2), Cost(name=5-10만원, type=3), Cost(name=10만원 이상, type=4)] <br>
+  - 가끔 - [Cost(type=1, name=3만원 이하), Cost(name=3-5만원, type=2), Cost(name=5-10만원, type=3), Cost(name=10만원 이상, type=4)] <br>
 <img src="[img_5.png](https://github.com/MeetUpEat/Zipbab/assets/52482206/15c47c29-61e7-4654-bba4-c6170f1d52b0)" width=400> <br><br>
 
 `6/5 18시 김태영`<br>
