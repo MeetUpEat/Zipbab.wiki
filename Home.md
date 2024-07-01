@@ -16,7 +16,7 @@
 |  과정  | 내용                                          |
 |:----:|:--------------------------------------------|
 |  문제  | 모임의 개수가 많아짐에 따라 xxx개에 달하며, 모두 표시 시 성능 문제 발생 |
-| 해결책 | Clustering 적용 (Cluster Marker 및 Leaf Marker 적용)          |
+| 해결책 | Clustering 적용 (NaverMap - Cluster Marker 및 Leaf Marker 적용)          |
 | 결과   | 최적화 결과 로딩 속도 변화는 Nm/s -> Nm/s로, xx% 개선 |
 
 ## 유지보수 및 개선사항
