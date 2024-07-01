@@ -32,8 +32,8 @@
 
 ## Ground Rule
 
-- [팀 그라운드 룰]() 
-- [데일리 스크럼]()
-- [Commit, Branch 컨벤션]()
-- [PR, Issue 컨벤션]()
-- [협의 사항 기록]()
+- [Team Rule](https://github.com/MeetUpEat/Zipbab/wiki/Team-Rule) 
+- [PR, Issues Convention](https://github.com/MeetUpEat/Zipbab/wiki/PR,-Issues-Convention)
+- [Commit, Branch Convention](https://github.com/MeetUpEat/Zipbab/wiki/Commit,-Branch-Convention)
+- [Discussion](https://github.com/MeetUpEat/Zipbab/wiki/Discussion)
+- [데일리 스크럼]() ?
