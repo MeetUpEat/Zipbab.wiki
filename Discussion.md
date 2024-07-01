@@ -78,5 +78,5 @@ AppSettingRepository의 getPrivacyInfo() : String로 개인정보처리방침 No
 <img src="https://github.com/MeetUpEat/Zipbab/assets/52482206/5eae492f-0560-44bb-b3c3-db7bb403947e" width=300> <br><br>
 
 `6/26 11시 김태영`<br>
-- 저희가 모두 공통 텍스트 스타일을 사용했기 때문에 text_styles.xml 파일에서 textColor를 지정하여 다크모드에 대한 텍스트 색상은 한 번에 대응하려고 합니다. <br><br>
-<img src="https://github.com/MeetUpEat/Zipbab/assets/52482206/b1298f8b-a5e4-4bfd-b463-e3342ec93481" width=400>
+- 저희가 모두 공통 텍스트 스타일을 사용했기 때문에 text_styles.xml 파일에서 textColor를 지정하여 다크모드에 대한 텍스트 색상은 한 번에 대응하려고 합니다. <br>
+<img src="https://github.com/MeetUpEat/Zipbab/assets/52482206/b1298f8b-a5e4-4bfd-b463-e3342ec93481" width=400> <br><br>
