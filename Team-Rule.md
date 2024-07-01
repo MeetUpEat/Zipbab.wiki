@@ -12,7 +12,7 @@
 - 문자열 이름 : (페이지)_용도 ⇒Ex) Strings.xml : fragment_title
 - 레이아웃 이름 : 속성_페이지 ⇒ Ex) Layout 패키지 안의 xml파일 : fragment_detail_list
 - 뷰 이름 : 속성_용도(사용방법) ⇒ Ex) <TextView> id 값 : tv_title
-    1. xml id 이름 통일 : TextView로 name 출력 → tv_name 등 /
+    - xml id 이름 통일 : TextView로 name 출력 → tv_name 등 /
         
         ref: https://stackoverflow.com/questions/12870537/android-naming-convention
         
