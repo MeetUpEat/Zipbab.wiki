@@ -19,7 +19,7 @@
 #### Domain Layer를 사용하지 않은 이유
 - App의 화면이 약 20개로 각 화면의 비즈니스 로직을 완벽하게 정의하기 어려웠기 때문에 우선 domain 레이어 없이 작성했습니다. 
 - 이후 중복되는 비즈니스 로직이 많아지면, 필요성에 따라 도입하기로 결정했습니다. <br>
-  -> 기본 기능이 완료된 시점에 검토한 결과, 중복되는 비즈니스 로직이 많지 않아 도입하지 않았습니다. <br>
+  -> 기본 기능이 완료된 시점에 검토한 결과, 중복되는 비즈니스 로직이 많지 않아 도입하지 않았습니다. <br><br>
   The domain layer is responsible for encapsulating complex business logic, or simple business logic that is reused by multiple ViewModels. <br>
   https://developer.android.com/topic/architecture/domain-layer <br><br>
 
