@@ -4,7 +4,7 @@
 
 | 김태영                                                | 이종성                                          | 박준식                                                    | 최윤찬                                                  |
 |----------------------------------------------------|----------------------------------------------|--------------------------------------------------------|------------------------------------------------------|
-| **[@rlaxodud214](https://github.com/rlaxodud214)** | **[@kory0115](https://github.com/kory0115)** | **[@DoTheBestMayB](https://github.com/DoTheBestMayB)** | **[@yoonchanchoi](https://github.com/yoonchanchoi)** |
+| **[@rlaxodud214](https://github.com/rlaxodud214)** | **[@DoTheBestMayB](https://github.com/DoTheBestMayB)** | **[@kory0115](https://github.com/kory0115)** | **[@yoonchanchoi](https://github.com/yoonchanchoi)** |
 
 <br>
 
